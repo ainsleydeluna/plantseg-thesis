@@ -3708,6 +3708,168 @@ AM-28, AM-29, AM-29a and AM-29b are unchanged, but for one sentence of AM-29 ite
 
 15. **Why.** The demo lets the manuscript and the defense show the interface that the group presents (AM-26 item 4). E3 beside E6 shows, on one photo and one input, the FP32 model and the INT8 model made from it, the step that the study measures on the dataset (DEMO-MODEL-2). A photo has no ground truth, so the pair shows two outputs and supports no claim; the dataset's own comparison stays in the results of record. The shown student is offered at the defense only: it exists only once AM-29's VAL choices' row names it (AM-29 items 3(f) and 9(d)), AM-29's VAL choices and TEST looks land in the days before the manuscript's cut, and its VAL and TEST values already enter the manuscript through AM-29's slots, so a photo adds no evidence there (DEMO-3MODEL-2). PHONE-LAT 2 gives the like-for-like figure that PHONE-LAT2-1 asks for: E3 on the phone's FP32 path with oneDNN on, against E6, in one sitting and at the same thread settings. The first sitting could give no ratio, since its FP32 path ran with mkldnn off and its thread setting did not bind (DL-258 (a)), and the phone's state is not fixed between sittings (DL-258 (b)), so E6 is timed again in the same sitting. The probe checks, before any timing, that the thread setting binds with oneDNN on and that E3's output stays within item 6(b)'s bounds with it, since PHONE-FIX-1's reason is not known. The shown student is timed by rule (PHONE-LAT2-1), and its phone row goes to the defense and the final manuscript only, and, as in the demo, never to the manuscript submitted by 2026-11-23. No value and no demo output is the reason for anything here.
 
+## AM-27a — The qualitative TEST figures redrawn for the final-defense revisions: Figures 4.9 to 4.13 rendered again from the saved arrays of DL-267's run, in the colours and layouts that Items 4 to 6 of the final-defense revisions specify (the amendment that AM-27 item 8 requires for a later use of the saved TEST arrays; amends AM-27 items 3 and 5 for this rendering, and item 6 only to add NOTE lines that carry counts; for this rendering only, amends rulings QUAL-A-1 Q3, Q4 (the key, not the rule), Q8 (the label's words and lines, not the value) and Q10 (its conditions (a) and (e) and the words "shown nowhere" of (f): the use it allows on TEST, the decision-log row it names and where the first figures are shown) and QUAL-AUD-1 N-10 (the opaque layer, not the scaling) and F-08; gives up the colour-blind-safe keys of the first rendering; amends no registered run; adds no test and no result; changes no registered analysis)
+
+Dated 2026-12-01. Status: DRAFT v4 (ORCH-10 under the group's delegation, started by Ice De Luna's "GO REPLAN-1" of 2026-11-30 15:22 +08:00; lane C's audit AUDIT-AM27a of 2026-11-30 and the second audit AUDIT-AM27a-2 of 2026-11-30 and 2026-12-01 folded in; Ice De Luna's OK of this final text: "AM-27a v4 OK, sha256 5bc91eb98452497e17867e72b39cd9b6618f47977ea4b37e3d4bc7ce537277a7" at 13:15 +08:00 on 2026-12-01; its decision-log row is DL-326).
+- **Fixed text.** From its commit this text is changed only by a new amendment, which lists the
+  results known when it is written. A dated bracket note only points to a later record or records an
+  outcome.
+- **In force** from the time its commit reaches the remote. Before then no array, image, mask or
+  per-image file of DL-267's run is read for a new rendering.
+- **A rejection** is entered verbatim in the decision log on the day it arrives. It changes a rule
+  only through a new amendment, which lists the results known when it is written. It never reopens a
+  run already made or a TEST evaluation.
+- **Written after the defense, before any new rendering.** AM-27 item 5 says that "a fault of layout
+  is corrected by rendering again from the arrays that the run saved, never by a new selection or a
+  new prediction", and ruling QUAL-A-1 Q10 lets a re-render come from a commit that differs from the
+  predict commit in scripts/qual_render.py alone. The changes asked for are more than a fault of
+  layout (new panels, new colours, a new error-map key), so this amendment registers them; the route
+  stays AM-27's: the saved arrays, no new selection, no new prediction.
+
+State at amendment (as of the commit).
+- AM-27's one use of TEST was made on 2026-11-13 (DL-267): the nine images of S by DL-182's rule,
+  the four models of record at seed 42, 63 tiles within 1e-6 of their records with equal confusion
+  counts (largest gap 0.0), eleven figure files, the run's manifest, and the arrays the predict steps
+  saved (canvases, masks, predictions, Figure 4.2's original pair), each named by sha256 in its
+  predict record, in plantseg_runs/qual1_tday_20261113T124754Z on the laptop. No AI session opened
+  any of them, apart from the one figure that DL-269 (i) records (shown to the orchestrator's session
+  at 20:49 +08:00 on 2026-11-14, against AM-27 item 6); nothing in this amendment rests on it. The
+  group viewed the figures (AM-27 item 6), and the panel saw them at the final defense.
+- The figures appear in the final-defense manuscript as Figures 4.9 to 4.13 (AM-27 item 3's
+  Figures 4.2 to 4.6; item 3 lets the number change with the manuscript's numbering).
+- The final defense was held on 2026-11-26. The panel asked three things of these figures (Items 4
+  to 6; CJD and Alarcon): to show the input image, the model's output and the ground truth side by
+  side; to show how the segmentation works, or its accuracy, better; and to use warmer, more visible
+  colours. The group's answer, chosen after the TEST results were known and after the group had
+  viewed the figures of DL-267, is the specification in Items 4 to 6 of
+  Revisions_Panel_Suggestions_Final_Defense.docx (sha256
+  f8a9da48ae2f3cfabc708d4a9cafad49820f05b4a56dcd3d96e53d78b534f373, as built on 2026-12-01): Figure
+  4.9 as six panels; Figure 4.10's columns as input, teacher, E1, E3, E6, ground truth, with each
+  prediction's per-image value printed; Figure 4.11's errors in four colours; warm colours over a
+  greyscale copy of the image at 60% opacity with a 2-pixel outline; the same colours and greyscale
+  in Figures 4.12 and 4.13; the reading order input, outputs, ground truth in every figure.
+- Known results: the TEST results of record (DL-249), the exploratory records to DL-325 and AM-29's
+  looks. None was made by or for this rendering.
+
+1. **The use.** The five figures are drawn again from the same nine images and the same saved
+   arrays of DL-267's run. No model is loaded, no image outside S is read, nothing is selected and
+   nothing is predicted: the saved arrays are the predictions of record's run, so no prediction is
+   recomputed. The render step reads only what AM-27's render step read: S.json and the select
+   record, the four predict records, their checks and values files, and the arrays they name, each
+   re-hashed against its record before it is drawn.
+2. **The display.** (a) Figure 4.9: one row of six panels on the 50th-percentile image: the input
+   photograph as read; the 512 × 512 canvas; E6's predicted mask; that mask over the image; the
+   ground-truth mask; E6's agreement map, with E6's per-image disease-only mIoU of record under it.
+   E6 is the model that the first rendering traced, that the text under the figure describes and
+   whose per-image score chose the image (DL-182 item 2); no model is chosen here.
+   (b) Figure 4.10, k = 9 in three parts: input, teacher, E1, E3, E6 and ground truth, the masks over
+   the image, each prediction's per-image disease-only mIoU of record under it. (c) Figure 4.11,
+   k = 9: input and the error maps of the four models, yellow for a disease pixel given its own
+   class, red for one predicted as background, orange for one given another disease and magenta for
+   a background pixel predicted as disease (QUAL-A-1 Q4's class-level rule unchanged; its false
+   negatives drawn as missed and wrong disease, as Figure 4.13 already drew them). The four colours
+   are the warm set that Item 6 names, not a colour-blind-safe set: by the measure of
+   scripts/smoke_qual.py (S6) the closest two, yellow and orange, are 10.8 apart, and orange and magenta 14.4, where the first
+   rendering's keys were held to 15. The legend and Figure 4.13's named pairs carry the difference.
+   Seven class colours lie under 3 CIEDE2000 of one of the four for normal vision (classes 21 and 42
+   near the yellow, 43 and 85 near the red, 45 and 66 near the orange, 102 near the magenta; the
+   nearest, class 85, is 0.2 from the red); where both kinds of key stand in one legend (Figure 4.9),
+   the error keys carry the prefix "(f)". (d) Figure 4.12, k = 3: the clean and
+   three corrupted rows; columns input, E1, E3, E6 and ground truth. (e) Figure 4.13, k = 3:
+   unchanged except the colours (QUAL-A-1 Q5; QUAL-AUD-1 F-05 and F-07 unchanged). (f) Colours:
+   every class keeps one colour in every figure, the colour that Item 6's palette() gives its class
+   index (the function that Item 6 gives the demo; the list of 116 is pinned by sha256
+   59caa1bdd3cfafcc82b22c4bd8b18fb26cd288d34abb460830eef6fb2f96cf3d); this replaces QUAL-A-1 Q3's
+   present-first list for this rendering. The list keeps neighbouring class indices at least 115 RGB
+   units apart but not every pair: 101 of the 6,555 pairs lie under 3 CIEDE2000 for normal vision,
+   none of them two diseases of one host plant (the smallest there is 6.1), so two classes shown in
+   one part may look alike. The step counts the pairs it shows that lie under 30 RGB units, a rough
+   count and not a measure of what the eye sees, as information only. Figures 4.11 and 4.13 tell a
+   wrong disease from the right one whatever the colours. (g) Over a photograph: the photograph in
+   grey (its luminance mapped into [40, 175]); the background class never painted; every other label
+   at 60% opacity with a 2-pixel outline in its own colour; the padding in light grey (215), opaque,
+   whatever was predicted there. Blended colours therefore appear, in place of the opaque layer that QUAL-AUD-1
+   N-10 accepted as built; N-10's scaling (nearest for label maps, the box filter for photographs) is
+   unchanged, and the legend shows each colour pure. Mask panels (Figure 4.9 (c) and (e)) are solid on
+   black. (h) The only numbers a figure prints are per-image values of record (AM-27 item 4;
+   QUAL-A-1 Q8), as percentages with two decimals. The label is shorter for this rendering: Figure
+   4.9 (f) prints "Disease-only mIoU: xx.xx%" on up to three lines, and Figure 4.10 prints the
+   percentage alone under each prediction, with one line under its legend that names it. This
+   replaces Q8's label "Per-image disease-only mIoU: xx.xx%" and its two lines. (i) Black is keyed "Background" only where a mask
+   panel shows it (Figure 4.9); over a photograph the key reads "Image in grey: background (not
+   painted)". This replaces QUAL-AUD-1 F-08's key for this rendering.
+3. **The check, again.** Before anything is drawn: (a) AM-27 item 4's gate as the render step
+   applies it (every predict record of the run present and its own; every array re-hashed against
+   its record; every tile checked and passed on 2026-11-13); and (b) for each of the 63 tiles, the
+   per-image disease-only mIoU recomputed from the saved prediction and the saved mask with the
+   evaluator's own function (src.eval.metrics.per_image_miou, 116 classes, classes 1 to 115, ignore
+   255, as src.eval.evaluate.evaluate_model calls it) equals the official value of record within
+   1e-6. One miss stops the step and nothing is drawn; a second attempt follows only after a
+   decision-log row states the cause. Chapter 4 states the outcome.
+4. **Code, audit and run.** The code is scripts/qual_render.py alone, changed in one commit on a
+   lane branch whose one parent is e79dfacae060cab747a4ad87c1b50a0c29d2634d (AM-27 item 5's audited
+   commit). QUAL-A-1 Q10's conditions (c) and (d) hold as written: the render commit differs from the
+   audited commit in scripts/qual_render.py alone, checked with git by the kit; the orchestrator reads
+   the diff and gives a numbered GO for a render-only block. Condition (b) holds for TEST: the change
+   is made on synthetic arrays and viewed on VAL arrays (the dry run below), and on no TEST array.
+   Condition (f) holds but for its last two words: the arrays are re-hashed, the TEST gate still
+   holds, the output goes to a new folder, and the first figures are kept. Conditions (a) and (e) and
+   (f)'s "shown nowhere" give way for this rendering: the use answers the panel's requests, not a
+   fault of layout that Ice reports; the decision-log row before the run is this amendment's, which
+   --rerender names in place of a row that states a fault; and the first figures, which stand in the
+   final-defense manuscript and which the panel saw, are kept as a record and stay in the revised
+   manuscript only as item 6 says. As Q10 says, nothing is selected or predicted anew, no
+   change follows from what a model output, and the manifest records both commits. The figures go into a new folder (figures_am27a) with
+   manifest_figures_am27a.json beside it, and nothing is overwritten. The file's Inputs class, its
+   re-render and font functions, its columns and its pair_lines and confused_pairs are AM-27's
+   audited text unchanged; wrap, which the pair functions call, differs in one STOP message. Its
+   smoke runs outside the repository on synthetic data only (smoke_am27a.py, its sha256 in the
+   decision-log row; it reuses scripts/smoke_qual.py's synthetic and wiring runs unchanged, and that
+   file's own figure checks name the old figures and do not apply to this commit). The smoke's check
+   of the evaluator's own function runs only where torch and src.eval import, so the full smoke is
+   run in the image of record before the dry run below. Lane C's audit of 2026-11-30 (AUDIT-AM27a)
+   and a second audit of the final file, this text and the kit (AUDIT-AM27a-2) are recorded in the
+   decision log before the run (DL-24). Before the run, the render commit renders once, in the image of record, a copy of the
+   VAL run of 2026-11-13 that was made from e79dfaca (DL-266's run 4), as a check of the code on real arrays;
+   its figures are VAL figures, and the group views them. The run is made once, from the render commit,
+   whose scripts/qual_render.py is the file that the second audit read (its git blob stands in the
+   decision-log row of the audits), on the laptop that holds DL-267's run folder, in the image of record
+   sha256:cb413304e2445e5c8ac3786f7a370f2ed05a07d11843b11687bb9eb23dc32c2b, with the font of DL-267's
+   run, by a kit that Ice De Luna runs after the orchestrator's numbered GO. The laptop's clone is a
+   new clone at the render commit under QUAL-CLONE-1's four patterns, its guard passed before the
+   step, as in DL-267; a clone that an AI session reads uses QUAL-CLONE-1's first three sparse
+   patterns. Before the step the kit holds S.json, the select record and the four predict records to
+   the sha256 that DL-267 gives them, and the step prints them again.
+5. **Who sees what.** As AM-27 item 6, with NOTE lines added (they carry counts only): no AI session
+   opens a TEST image, a mask, a per-image file, the cache, the identities of S or a figure of this
+   run. The kit prints counts, hashes and PASS, NOTE or STOP lines. The group views the figures and
+   places them in the manuscript; a fault the group finds is described in words that say nothing
+   about what a model predicted. The run's manifest stays with the TEST session's records, outside
+   the repository; the decision-log row of the run gives its sha256 and the sha256 of each figure.
+6. **Reporting.** Chapter 4 says that the figures were drawn again after the final defense from the
+   same images and predictions, in the colours of Item 6, and that every image again matched its
+   recorded value (the revisions' Items 4 to 6). If the run passes by 12:00 +08:00 on 2026-12-02, by
+   the clock, all five figures of this rendering replace DL-267's in the revised manuscript, whatever
+   they show; none is mixed with the first rendering. If it has not passed by then, the figures of
+   DL-267 stay in the revised manuscript unchanged and the revisions say so; nothing is substituted.
+   The run may then be made later under this amendment, unchanged, for a later version of the
+   manuscript only; if it passes, all five figures of this rendering replace DL-267's in that
+   version, whatever they show, and none is mixed with the first rendering.
+7. **What does not change.** This rendering runs no model and scores nothing on TEST, and it gives
+   no model or artifact a TEST look. AM-19 item 1(c), AM-22 item 1(h), AM-24 item 2 and AM-27 item 8
+   stand as AM-28, AM-29 and AM-29a amend them for their own looks. DL-182 stands; its item 5 stands
+   as AM-27 item 5 reads it: no image is replaced or cropped and no prediction is made anew; the
+   saved predictions are shown again in other colours. AM-27 items 1, 2 and 4, item 6 but for the
+   NOTE lines of item 5 here, item 7's reporting rules (the figures are examples chosen by DL-182's
+   rule, each image is shown as it came out, the check's outcome is given and no claim rests on a
+   figure; its cut of 2026-11-15 is spent) and DL-267's figures as a record stand. The demo's colours are
+   DEMO-PAL-1's matter, not this amendment's. Any other later use of TEST still needs its own
+   amendment.
+8. **Why.** The panel asked for clearer and warmer figures at the final defense, and the group chose
+   these changes in answer. They change what a reader sees, not what a model predicted: drawing from
+   the saved arrays keeps every prediction and every value of record as it was, and the recheck
+   shows it.
+
 ## Status of PREREGISTRATION §10 items after these amendments
 
 | Item | Status |
