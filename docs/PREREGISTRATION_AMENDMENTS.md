@@ -3870,6 +3870,212 @@ State at amendment (as of the commit).
    the saved arrays keeps every prediction and every value of record as it was, and the recheck
    shows it.
 
+## AM-30a — The phone demo's colours for the revised manuscript: Item 6's palette() and new Appendix D screenshots (amends, for the palette and those screenshots only, AM-24 item 11(n)'s Stop and its Reporting clause as AM-26 item 1 words it, the demo's cut that AM-26 item 1 sets in place of the cut of AM-24 item 12, AM-26 item 3 and AM-30 items 8(d) (as item 4(e) reads it), 10 and 14, with DL-265's sentence on a later version read with them; opens one slot under DL-269 (a); amends no registered run; adds no test and no result; changes no registered analysis)
+
+Dated 2026-12-01. Status: DRAFT v3 (ORCH-10 under the group's delegation; DEMO-PAL-1, approved by Ice De Luna at 15:22 +08:00 on 2026-11-30 in the words "DEMO-PAL-1 OK"; AUDIT-AM27a-2's finding K2-MAJ-2 and the orchestrator's ruling AUD-AM27A-3 (option A), which require this amendment before the demo is rebuilt; AUDIT-DPAL1 and the orchestrator's ruling AUD-DPAL1-1 on the kits (ORCH-10, 1 Dec 2026); the audit of this text, AUDIT-AM30a-1 (PASS WITH CHANGES; its 41 fixes applied under the orchestrator's ruling AUD-AM30A-1-1, ORCH-10, 1 Dec 2026); Ice De Luna's OK of this final text: "AM-30a v3 OK 5e3ab2f0" at 16:41 +08:00 on 2026-12-01, on the text of sha256 5e3ab2f0fd7a89367522ab9497b53b0c0eacdd1b8c761d1c628dfab3468826e6; its decision-log row is DL-332, which gives that sha256 and the committed text's).
+- **Fixed text.** From its commit this text is changed only by a new amendment, which lists the
+  results known when it is written. A dated bracket note only points to a later record or records an
+  outcome.
+- **In force** from the time its commit reaches master on the remote, and only if that is before 12:00 +08:00
+  on 2026-12-03 (ruling AUD-DPAL1-1), by the clock, never by a demo output, and before any step of
+  item 1 is made (a step: the push of item 1(a), the build of item 1(b) or the copy of item 1(c); the
+  kits, ctx_PAL1 and the kits' simulations, prepared before this text, are not steps). Step 1's GO is
+  given only after the orchestrator has found this text's commit on master and entered the time at
+  which it reached master in its ledger and in item 5's row. If its commit reaches master
+  later, or a step of item 1 was made before, it is void: no step of it is made, Appendix D
+  keeps build 2's captures, the revisions' Item 6 is answered by Figures 4.9 to 4.13 as AM-27a item 6 leaves them, and
+  Item 6's rows on the demo are left out of the revised manuscript; a later version then needs a new
+  amendment. Before this text is in force no step of it is made. Whether and when this text is
+  committed is never decided by a demo output. Approval gates nothing here.
+- **A rejection** is entered verbatim in the decision log on the day it arrives. It changes a rule
+  only through a new amendment, which lists the results known when it is written. It never reopens a
+  run already launched or a TEST evaluation.
+- **Written after the final defense and before any output of this version.** This text was written
+  after the final defense (2026-11-26), after the panel's revisions were set (Item 6 of
+  Revisions_Panel_Suggestions_Final_Defense.docx, sha256
+  f8a9da48ae2f3cfabc708d4a9cafad49820f05b4a56dcd3d96e53d78b534f373), after AM-27a's commit
+  (DL-326 to DL-329) and after AUDIT-DPAL1 had read the kits; and before the
+  commit of item 1(a), before any build of the version it allows and before that version had run on
+  any photograph. The outputs of build 2 on the three photographs of item 2 are known (DL-265;
+  DL-268), and so are Item 6's palette() and its 116 colours (AM-27a item 2(f)). The version runs
+  build 2's model, preprocessing and engine, so a result of it is meant to differ from build 2's on the
+  same photograph only in the colours in which the classes are drawn, in the Overlay setting that a
+  capture shows and in its time; item 3(b) checks the class names and shares against build 2's. It chooses no model,
+  no setting and no result; the demo has no result (AM-24 item 11(n)).
+
+State at amendment (as of the commit; the commit's decision-log row lists every row and record read
+after this text was written).
+- The demo. Its minimal version (DL-264) and build 2 (DL-265) serve E6 seed 42 alone (INT8, QNNPACK
+  TorchScript, sha256 cf14ae0362d07f6a576405320780622f504f1bccd032335c2968c02e37dbb0bb). Build 2's code
+  is lane/demo at 72e3196ec9f0e0db361f0c561cf9a2e371095ced. Appendix D shows build 2's results:
+  Figures D.1 to D.3 on the laptop and D.4 to D.6 on the phone, of 13578.jpg (set 1), 1000003127.jpg
+  (set 2, chosen by the researchers after that set's results had been seen; DL-268 (1)) and 13573.jpg
+  (set 3), with the display crop of DL-268 (2). AM-30's defense version and its records (DL-314 to
+  DL-325) are as recorded; slot S30-1 was not filled (ruling DEMO-APPX-1a;
+  DL-331 of this text's commit). The demo froze on 2026-11-25 (AM-24 item 11(n); AM-30 item 8(d)).
+- AM-27a is in force (DL-326 to DL-329). Its rendering of Figures 4.9 to 4.13 in Item 6's colours was
+  run on 2026-12-01 (DL-330, the row of AM-27a item 5), as of the commit.
+- The revisions' Item 6 (Alarcon) asks for the same colours in the demo: palette() of demo/common.py
+  replaced, the demo rebuilt from build 2, the six results of Figures D.1 to D.6 taken again on the
+  same two devices with the same photographs, four FIND/REPLACE rows and a new last row of Table D.1,
+  with [COMMIT], [DATE], [VALUE] and [FIGURES] to fill.
+- The kits (DEMO-PAL-1; thesis_prompts/demopal1_20261201, outside the repository): a commit kit, a
+  laptop kit and a phone kit with a README. AUDIT-DPAL1 passed them after fixes, with 35 patch items
+  (ruling AUD-DPAL1-1). None has run; the laptop holds ctx_PAL1, made from build 2's context with demo/common.py
+  replaced, from which nothing has been built.
+
+1. **The version allowed (PAL1).** One later version of the demo, for display only: build 2 with the
+   function palette() of demo/common.py replaced by the revisions' Item 6's palette(), whose 116
+   colours are the list that AM-27a item 2(f) pins (sha256
+   59caa1bdd3cfafcc82b22c4bd8b18fb26cd288d34abb460830eef6fb2f96cf3d), and nothing else changed.
+   (a) Code: one commit on a new branch lane/demo-pal1, whose one parent is
+       72e3196ec9f0e0db361f0c561cf9a2e371095ced, changing demo/common.py alone (the file's sha256
+       8075ad7c…, git blob 8b1192b1…; the commit's tree 0c9e65d3…), with no trailer. The branch is
+       pushed once and never forced; lane/demo and master are not touched.
+   (b) Laptop: a Docker image built from build 2's 46 context files with demo/common.py replaced (the
+       context's sums file has sha256 fc7560e6…, which differs from build 2's in that one line), whose
+       installed packages equal those of build 2's image
+       (sha256:c93feb7641f6461e2903428384323d96cf5c8825b0fc285c4c37421594a90307) by pip freeze,
+       compared byte for byte; the lane's smoke passes 8 of 8 before the server starts. After a stop for
+       the packages, the image is the one that item 3(a) makes from build 2's image.
+   (c) Phone (the Huawei nova 5T, the server in Termux): a new folder copied from build 2's folder on
+       the phone, whose 46 files are checked before the copy, with demo/common.py replaced and the 46
+       files checked again; build 2's folder is left as it is.
+   (d) Model, preprocessing, engine and page: build 2's (E6 as above; the page of DL-265). Each server
+       prints the model's sha256 and the engine before any upload and loads no other model. Only the
+       colours in which the classes are drawn change.
+   (e) The kits: DEMO-PAL-1's commit kit, laptop kit and phone kit with their README, as AUDIT-DPAL1's
+       Appendix A patches them and as this text's audit fixes them. Their sha256, and those of the
+       sums files that they check, are entered in this text's decision-log row; the orchestrator reads
+       them diff-only against AUDIT-DPAL1's Appendix A and this text's audit before step 1's GO (DL-24,
+       as DL-277 and DL-279 amend it); each is run by Ice De Luna after the orchestrator's numbered GO
+       on its sha256, one laptop kit at a time (LS-1); and no other kit makes a step of this text, but
+       under item 3(a).
+2. **Photographs, runs and captures, fixed now.**
+   (a) The photographs are those that Figures D.1 to D.6 show now: 13578.jpg, 1000003127.jpg and
+       13573.jpg, as the placed copies that DL-265 records (AM-25; the sums file of the sixteen, sha256
+       b3741841e1660357eba45f9365cd2d2df1f060642502d4be49a9b40a6b7d3e55), checked by sha256 on each
+       device before its server starts. 1000003127.jpg is DL-268 (1)'s choice, made after build 2's
+       results of set 2 had been seen. It is kept, so that each figure shows the photograph it showed;
+       no new choice is made, and Appendix D's sentence on that choice stands.
+   (b) The runs: the laptop first (Figures D.1 to D.3), then the phone (Figures D.4 to D.6), as AM-24
+       item 11(n)'s Method asks. If the laptop has no passing run after item 3(a), no phone run is made
+       and item 5's fallback applies; otherwise the phone's run is started by the end of the day after
+       the laptop's passing run, by the clock, whatever the laptop's results show, and a run not started
+       by then is entered as not made, with its reason, and item 5's fallback applies. On each device the three photographs are uploaded in that order, each
+       once, and each upload is identified by the sha256 that the server prints. A run fails when its
+       kit ends with a FAIL line, as it does on a repeated file, a file that is not one of the three or a
+       fourth upload. An upload out of that order is a deviation: the run stands, and each capture is
+       matched to its photograph by the sha256 that the server printed and by time (DEMO-ORDER-1).
+   (c) The overlay: the Overlay slider is left at the page's 60% and is not touched. A capture at
+       another setting is kept and its setting stated; it is never retaken (AM-30 item 5(b)).
+   (d) The captures: two after each result, whatever it shows: A, the photograph with its result and
+       the Overlay row; B, the rest of the page down to its footer (DL-265's form; the kits say how
+       each is taken on each device). A missed capture is never mended by a new upload. If more than
+       two captures follow a result, the first two by time are A and B, and the others are kept as
+       evidence and shown nowhere.
+3. **Failures, the check and what is shown.**
+   (a) A run that fails on a fault of the block, the cable or the picker is made once more, whole,
+       by a kit under a new name that differs from the failed one only in its names and in the fix of
+       that fault, read diff-only by the orchestrator before its GO, whose sha256 is entered in item 5's
+       row, and never for what the model output (DL-265's rule; AM-30 item 5(d)). A missed capture, or a
+       capture that fails (b), is not such a fault and is never mended by a repeat. The failed run is
+       kept as evidence and shown nowhere. A kit that stops before its first upload makes no run
+       (DL-265 (4)): it is run again where its guards allow, or once replaced as above; a stop because
+       the packages differ from build 2's (item 1(b)) is answered once, by a kit under a new name that
+       makes the image FROM build 2's image, by its id, with demo/common.py replaced by the file of item
+       1(a) and nothing else, read diff-only by the orchestrator before its GO; before its server starts,
+       its files under /app are checked against build 2's image's by sha256 (equal but for
+       demo/common.py) and its pip freeze against build 2's (equal). If that kit stops too, PAL1 is not
+       built on that device, and item 3(c) applies.
+   (b) Before any text is changed, and whatever the results show, the orchestrator views the twelve
+       captures beside the runs' outputs and records for each, as met or not met: that A shows the whole
+       photograph with its result and the Overlay row with its value; that B reaches the footer, and that
+       the swatches of its class list (the page's pure colours; A shows them blended with the photograph)
+       lie in Item 6's warm band only (hues from 300° to 55°: no green, cyan or blue); that the class
+       names and shares in B equal those of build 2's capture of the same photograph on the same device
+       (DL-265), as the check that the outputs are build 2's; and that the server printed the card's
+       sha256 and the engine qnnpack before its first upload. It also records the Overlay value that A
+       shows. A criterion not met is entered with its capture, and nothing is mended for it.
+   (c) PAL1's captures replace build 2's in all six figures or in none, whatever they show. If, after (a), a result has no
+       capture A or B, or a capture fails (b), Appendix D keeps build 2's six figures and item 5's
+       fallback applies. No capture is chosen among, retaken or edited, and a display crop is made
+       only by DL-268 (2)'s rule, panels (a) of Figures D.1 to D.3 taking it if, and only if, they take it
+       in the manuscript as it stands at this text's commit.
+   (d) Item 6's brackets are filled from item 5's row on master: [COMMIT], the commit of item 1(a);
+       [DATE], in the new row of Table D.1 the day of that commit and elsewhere the day of the runs
+       (each day, if two); [VALUE] and [FIGURES], the Overlay value that each capture A shows, with its
+       figures, one "[VALUE]% in Figures [FIGURES]" for each value, joined by "and to", as in the
+       sentence that the row replaces.
+4. **The clauses amended, for PAL1 and its captures only.**
+   (a) AM-24 item 11(n)'s Stop: the freeze of 2026-11-25 (read as 00:00 +08:00 on that day; AM-30
+       item 8(d)) stands for every version of the demo but PAL1. PAL1 is built and run after it, once
+       on each device but as item 3(a) allows, and only while this text is in force.
+   (b) The demo's cut that AM-26 item 1 sets (12:00 +08:00 on 2026-11-16) is, for PAL1's captures,
+       the submission of the manuscript revised after the final defense; item 5 governs.
+   (c) AM-24 item 11(n)'s Reporting clause, as AM-26 item 1 words it and AM-30 item 8(b) extends it,
+       gains, after "the E3 and E6 pair of the defense version that AM-30 admits": "and, in the
+       manuscript revised after the final defense only, AM-30a's version PAL1, whose captures replace
+       build 2's in Figures D.1 to D.6 as AM-30a items 3(c) and 5 allow".
+   (d) AM-26 item 3's list, and AM-30 item 10's, of what may change for the demo after the freeze
+       gain, in the manuscript revised after the final defense only, the rows of the revisions' Item 6 as the file
+       revisions_item6_rev_20261201f.json gives them, with the correction of this text's audit (sha256
+       4e9fb1acfa208c426f8be7807f63c2d6a782a85398974877583a9f4983c03c10, entered before Ice De Luna's
+       OK; no other wording is used):
+       one in Chapter IV's paragraph on the demonstration; three in Appendix D, on the overlay, on
+       retakes and on departures; a new last row of Table D.1; and the captures of Figures D.1 to D.6.
+       They are given as Ctrl+F FIND/REPLACE rows in passive voice, with their brackets filled by item
+       3(d). These rows, the captures and Appendix B's rows below are a slot that DL-269 (a) allows
+       after the numbers freeze, opened here (S30a-1): it is filled by completion alone, through the
+       orchestrator's builder, from item 5's row on master, and the fill is entered in the decision log
+       (DL-269 (a); AM-30 item 9(i)'s form). If PAL1's captures replace build 2's, Appendix B's amendment list gains AM-30a's row and Table
+       B.6 gains item 5's row, in the form that AM-30 item 10 sets for slot S30-3; otherwise
+       Appendix B is not changed for the demo. Nothing else of the manuscript changes for the demo, and nothing waits for it.
+   (e) AM-30 item 8(d): its reading of the demo's freeze (00:00 +08:00 on 2026-11-25) holds for PAL1
+       as (a) gives it, and no build of the defense version is made after that time, as written; PAL1 is
+       not a build of that version. AM-30 item 14 reads, for PAL1 only: the Stop of
+       AM-24 item 11(n) as (a) gives it; "AM-26, but for item 1's cut and Reporting clause for slot
+       S30-1 and item 3's list for slot S30-3" with ", and for PAL1 as AM-30a amends them" added; and
+       "what Appendix D shows of build 2" with ", until PAL1's captures replace it under AM-30a" added.
+       DL-264, DL-265 and DL-268 stand as the records they are. DL-265's sentence "a later version goes
+       only to the defense and MVA" restates AM-24 item 11(n)'s Reporting clause and is read with (c).
+5. **Records** (AM-24 item 9; AM-26 item 2(b), which applies to PAL1 as written). PAL1's captures
+   enter the revised manuscript only if a decision-log row, marked "exploratory (AM-30a)", entered by the end of the day after the last
+   run (AM-24 item 9) whatever the captures show and committed to master before that manuscript is
+   submitted, by the clock, never by a demo output, gives: the time by the clock at which this text's commit reached master, from its kit's
+   record, and the orchestrator's GO of each step; the commit of item 1(a), with the commit kit's record
+   by sha256; for each device, the time by the clock at which PAL1 was built there, the photographs'
+   check by sha256, the laptop image's id and its pip
+   freeze comparison, the check of the phone folder's 46 files, and the model's sha256 and engine as
+   each server printed them; for each run, the device, the times, each upload by the sha256 that the
+   server printed, each capture by sha256, the Overlay value of each capture A, and every deviation;
+   the outcome of item 3(b); every failed run of item 3(a) with its reason; the kits and the sums files that they check by sha256; and each kit's output files and the
+   capture map by sha256. If
+   no such row is on master by those times, or item 3(c) keeps build 2's figures, Appendix D keeps build 2's
+   captures, Item 6's rows on the demo are left out, and Item 6 is answered by Figures 4.9 to 4.13
+   as AM-27a item 6 leaves them. An item that is not made is entered with its reason (AM-24 item 9).
+6. **What does not change.** AM-24 item 11(n)'s other clauses: its Model clause (PAL1 serves build
+   2's E6), its Input as AM-25 item 1 words it, its Method and its Split ("no TEST image, ever").
+   AM-25. AM-26, but for item 1's cut and Reporting clause and item 3's list, for PAL1; its item 2 is
+   unchanged. AM-30, its defense version, its slots and its records (DL-314 to DL-325), but for items
+   8(d), 10 and 14 as item 4 reads them for PAL1; AM-30 item 5(c)'s rule for that version stands.
+   DL-264, DL-265 and DL-268 as records, and the 64 screenshots that DL-265 records. AM-27 and AM-27a;
+   the figures and the demo share Item 6's colours only. PAL1 and its captures serve the manuscript
+   revised after the final defense only; any other use, the MVA track's included, needs a new amendment. Every run, selection, artifact, value, test,
+   threshold and conclusion of record; E6 and E3 of record are not changed, re-selected or re-scored.
+   The demo shows no accuracy on a photograph and is never a result; its times are a demonstration,
+   not a measurement; its class names are the model's output, not a diagnosis. Chapters I to III are
+   untouched (DL-20), and Chapter V is unchanged. DL-269 (a)'s numbers freeze stands, but for the slot
+   that item 4(d) opens, and AM-24 item 12 stands but for the demo's cut, as AM-26 item 1 and item 4(b)
+   read it.
+7. **Why.** At the final defense the panel asked for warmer, more visible colours in the demo and for
+   Appendix D's results to be taken again with them (Item 6; Alarcon), as it asked for the figures,
+   which AM-27a redraws. The change is of display only: the same model on the same photographs is
+   expected to give the same predictions (item 3(b) checks the class names and shares), and only the colours in which they are drawn change, so the manuscript's
+   figures and its demo use one set of colours. The committed text allows no rebuild after the freeze
+   and no later version in the manuscript unless an amendment names the clauses (AUDIT-AM27a-2,
+   K2-MAJ-2); this is that amendment.
+
 ## Status of PREREGISTRATION §10 items after these amendments
 
 | Item | Status |
