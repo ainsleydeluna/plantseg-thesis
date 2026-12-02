@@ -43,14 +43,17 @@ class ClassInfo:
 
 
 def palette(n: int) -> list[tuple[int, int, int]]:
-    """Deterministic, well-spread display colours (golden-angle hues). Display only, never data."""
-    cols = [(0, 0, 0)]                                   # class 0 is never painted on the overlay
+    """Warm display colors: hues from magenta (300 deg) through red and
+    orange to yellow (55 deg), never green or blue. Display only."""
+    cols = [(0, 0, 0)]                        # class 0 is never painted
     for i in range(1, n):
-        h = (i * 0.618033988749895) % 1.0
-        s = 0.70 + 0.25 * ((i * 7) % 3) / 2.0
-        v = 0.95 - 0.20 * ((i * 5) % 2)
+        t = (i * 0.618033988749895) % 1.0     # golden-ratio spread
+        h = ((300.0 + 115.0 * t) % 360.0) / 360.0   # 300 to 55 deg
+        s = 0.85 + 0.15 * (i % 2)
+        v = 1.00 - 0.12 * ((i * 5) % 3) / 2.0
         r, g, b = colorsys.hsv_to_rgb(h, s, v)
-        cols.append((int(round(r * 255)), int(round(g * 255)), int(round(b * 255))))
+        cols.append((int(round(r * 255)), int(round(g * 255)),
+                     int(round(b * 255))))
     return cols
 
 
