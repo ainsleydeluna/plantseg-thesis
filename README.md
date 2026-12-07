@@ -35,6 +35,10 @@ We ran eight pre-registered comparisons at seed 42 (one-tailed Wilcoxon signed-r
 
 E6 did not pass the pre-registered non-inferiority check against E3 (margin 2.0 pp). It scored 5.17 pp lower, and the lower bound of the one-sided 95% BCa interval was −7.14 pp. Parameter storage went from 11.19 MB to 2.97 MB. The parameter count (2,933,688) and compute (2.04 GMACs) stay the same.
 
+### Context: the published PlantSeg benchmark
+
+The PlantSeg paper (Wei et al., 2026) reports 10.22% mIoU for a MobileNetV3 baseline. Scored the same way, our undistilled student E1 reached 36.39%. This gap is not from distillation, since E1 uses no teacher. The training set-ups differ (pretrained backbone, learning rate, loss, schedule), and the paper does not give its MobileNetV3 configuration, so the two numbers are context, not a like-for-like comparison.
+
 ## Repository layout
 
 ```
