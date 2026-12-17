@@ -4076,6 +4076,265 @@ after this text was written).
    and no later version in the manuscript unless an amendment names the clauses (AUDIT-AM27a-2,
    K2-MAJ-2); this is that amendment.
 
+## AM-32 — For the MVA 2027 paper only: latency and peak memory on one Raspberry Pi 4 with each process pinned to fixed cores (oneDNN off), the eight SE gates kept in FP32 at seeds 43 and 44 on VAL, and the first images of S from AM-27a's Figure 4.10(a) (amends, for these items only: AM-24 item 8, and item 11(m)'s Models, Method, May-show, Stop and Slot clauses, for Item A; AM-29 item 1's bar on latency and efficiency scoring, and AM-29 item 11's bar on a latency, size or efficiency claim and on setting a mixed-precision model beside an INT8 model's efficiency, for G2's seed-42 file in Item A and for Item B's reporting (items 2(a), 2(g) and 3(d)); AM-29 item 2(e)'s "no other seed is swept", and AM-24 item 5's bar on re-scoring a model of record through a group as AM-29 item 2(g) reads it, for E6 at seeds 42 (item 3(e)), 43 and 44 through G0 and G2 on VAL (items 3(a) and 3(e)); and AM-27 item 7 and AM-27a item 7, for Item C, as the amendment that AM-27 item 8 and AM-27a item 7 require for a later use of TEST's figures; amends no registered run, TEST evaluation, test, result or conclusion; adds no test)
+
+Dated 2026-12-05. Status: DRAFT (Ice De Luna's OK under the group's delegation, 2026-12-17 21:55 +08:00, in the words "licence member: Ainsley De Luna; AM-32 v7a OK 1663da75", on the text of sha256 1663da75644c4cad10c32bcd6fec6d8dc55dfe1b3e8b3fce56f523c446551977; the orchestrator's rulings MVA-REVIEW-1 (a) to (c), MVA-REVIEW-1b and PRO-DEC-1 (ORCH-10, 1 Dec 2026); Ice De Luna's approval of MVA-D811-1's decisions D1 to D17 and of PLAN-AMEND-PI-1, 2026-12-05 19:03 +08:00; Ice De Luna's approvals of PLAN-AMEND-PI-2 (ORCH-12), 2026-12-11 18:23 +08:00, and of PLAN-AMEND-PI-3 (ORCH-12), 2026-12-13 13:29 +08:00; Ice De Luna's approval of PLAN-AMEND-REVIVE-1 (ORCH-12), 2026-12-17 21:09 +08:00; its decision-log row is the row of its commit).
+- **Fixed text.** From its commit this text is changed only by a new amendment, which lists the results known when it is written. A dated bracket note only points to a later record or records an outcome.
+- **In force** from the time its commit reaches the remote, and only if that is before any step of Items A to C (a kit's laptop self-test included) and before 20:00 +08:00 on 2026-12-22. If its commit reaches the remote later, it is void and no item is made, and no later version is written (PLAN-AMEND-REVIVE-1). This text first set 20:00 +08:00 on 2026-12-15; that time passed with the text not committed and no value of Items A to C in existence, and PLAN-AMEND-REVIVE-1 (Ice De Luna's approval, 2026-12-17 21:09 +08:00) set 2026-12-22 and moved Items B and C's cut to 2026-12-27 (item 6), before this text's commit.
+- **A rejection** is entered verbatim in the decision log on the day it arrives. It changes a rule only through a new amendment, which lists the results known when it is written. It never reopens a run already launched or a TEST evaluation.
+- **Written after the results.** This text was written after the TEST results of record, every registered result, AM-29's Step 1 and looks, DL-258's phone sitting, PHONE-LAT 2's failed probe, AM-27a's redrawn figures and AM-27b's run not being made were known, and before any step of Items A to C existed. Its items were chosen after those results were known, on an outside model's review of MVA draft v1.1 and the orchestrator's ruling MVA-REVIEW-1; Item C's source and licence rules (MVA-D811-1's D12 and D13, written on 2026-12-01) were approved on 2026-12-05, after AM-27b's run was known not to be made.
+
+State at amendment (as of the commit; the commit's decision-log row lists every row and every value read after this text was fixed).
+- Every decision-log row up to DL-334 at 2e8d369e083c0eb0d81ce86cab9bb7f50d5ad543 (K4's merge commit on master) is known, and everything that the States of AM-27a, AM-29, AM-29a, AM-29b, AM-30 and AM-30a list.
+- TEST. The TEST results of record (DL-249) and AM-28's and AM-29's looks are known. AM-27's Figures (DL-267) and AM-27a's redrawn Figures 4.9 to 4.13 (DL-330, each by sha256) show the predictions of the teacher, E1, E3 and E6 on the nine images of S; the group has viewed both sets, and AM-27a's are in the revised thesis manuscript. No AI session has opened a figure of AM-27a's run (DL-330). Two figures of AM-27's run reached an orchestrator's chat against AM-27 item 6: on 2026-11-14 one figure of the manuscript, a TEST image of S with its per-image scores (DL-269 (i)); and on 2026-12-01 the defended Figure 4.9, DL-267's fig4_2.png, which shows the 50th-percentile pick (AM-27 item 3(a)), the second image of Item C, and which ORCH-10, the orchestrator that drafted this text, saw (DL-333). Nothing in Item C rests on either: its source follows a dated rule (item 4(a)), its images follow DL-182, and its columns follow AUDIT-AM32-TEXT-1's F-03, written before that screenshot, in MVA-D57-1's order (Q6). So Item C's tiles are known to the group in content. AM-27b, which would have redrawn the same figures in other class colours, was not committed to master and its TEST run was not made: its text was never in force, and its cut, 12:00 +08:00 on 2026-12-03, passed with no TEST run made (DL-334). AM-27a's figures are therefore the thesis's figures of record.
+- VAL. E6's converted VAL of record: seed 42 0.33082112669944763 (DL-131), seed 43 0.3489743173122406 (DL-143), seed 44 0.319689005613327 (DL-145). DL-293's groups at seed 42, among them G2 0.3531908094882965, +0.022369682788848877 over G0, with INT8 shares of parameters and of MACs 0.4825 and 0.9938; G2 is followed up at seeds 43 and 44 because of that value. No G2 value at seed 43 or 44 exists, and no G2 file exists (item 2(a)).
+- Devices. DL-258's phone sitting, its values and its readings (a) to (d) are known: its FP32 path did not bind the thread setting, and its 1-thread INT8 processes changed level. PHONE-LAT 2's probe failed (oneDNN; exits 139, 139 and 139), and PHONE-LAT 2 was not made (DL-324; DL-325). The device of Item A is one Raspberry Pi 4 Model B 8 GB, lent by a classmate, chosen before any number from it existed (MVA-D811-1 sec. 3.3; Ice De Luna's approval of D3, 2026-12-05 19:03 +08:00): native 64-bit Linux, readable temperature, clocks and throttle state, no container; torch 2.1.0's QNNPACK runs the same ARM64 kernels on its Cortex-A72 as on the phone's Cortex-A76, with no runtime feature check (PyTorch v2.1.0 source, MVA-D811-1 sec. 3.3). Its set-up facts, read by PI-SETUP-1 with no model copied or loaded and nothing timed (PI-SETUP-1 installs the runtime and is not a step of Item A), are entered after this text's commit by a decision-log row of their own (the set-up row), before 12:00 +08:00 on 2026-12-23 and before any step of Item A (PLAN-AMEND-PI-3). PLAN-AMEND-PI-1 had set 12:00 +08:00 on 2026-12-11; that time passed with PI-SETUP-1 not run, no set-up fact entered and no number from the device known, and PLAN-AMEND-PI-2 (Ice De Luna's approval, 2026-12-11 18:23 +08:00) replaced it, together with its fallback to the phone, with 12:00 +08:00 on 2026-12-16; PLAN-AMEND-PI-3 (Ice De Luna's approval, 2026-12-13 13:29 +08:00, still with no set-up fact and no number from the device known) replaced that with 12:00 +08:00 on 2026-12-23 and gave Item A its own cut (item 6), both before this text's commit. The set-up row gives PI-SETUP-1's time, its log's sha256 and its values: board and revision, OS release, kernel, Python, the torch wheel's sha256, quantized engines, cpuinfo_max_freq of cpu0 to cpu3, governor, temperature and get_throttled at idle, cooling and power supply fitted. If the set-up row is not on master by 12:00 +08:00 on 2026-12-23, or the Pi's loan ends before Item A's sittings end, Item A is entered "not completed by AM-32's cut" and is not reported; no other device replaces the Pi. No step of Item A exists.
+- The paper. MVA draft v1.1 reports G2 at seed 42 (+2.24 pp; Sec. 3.6, Table 3) and latency from the x86 proxy only (Sec. 3.8; Sec. 4).
+
+1. **Why, and what stays.** Written on 2026-12-01 and revised on 2026-12-05, after the TEST results, the defense (2026-11-26)
+   and every registered result, for the MVA 2027 paper (deadline 2027-01-14 23:59 JST) only. An outside model's review of
+   v1.1 named on-device latency as the paper's largest gap, and MVA-REVIEW-1 accepted it, with Items B and C. Two earlier
+   tries did not give a usable FP32 reference: DL-258's phone sitting (AM-24 item 11(m)), whose FP32 files ignored the
+   thread setting (about six cores at both settings) and whose 1-thread INT8 runs changed speed during the timed passes;
+   and PHONE-LAT 2 (AM-30 item 6), not run because oneDNN failed its probe (three crashes, exit 139). This amendment keeps
+   oneDNN off (PHONE-FIX-1), binds the threads by pinning each process to fixed cores, and moves the measurement to a
+   board whose temperature, clocks and throttling can be read. It changes no registered run, TEST evaluation, test, result
+   or conclusion; DL-258's sitting stays out of the paper (AUD-MVA-1, R1); DL-293's "no group adopted" stands; the thesis
+   manuscript does not wait for, and does not report, these items. Nothing here is scored on TEST. Unchanged: AM-24 but as
+   the heading says (its item 12 already sends a later result to the MVA track); AM-27 but item 7, and AM-27a but item 7,
+   for Item C (AM-27a item 5's records stand); AM-28; AM-29 but the clauses that the heading names; AM-29a; AM-29b; AM-30, whose item 6(a)
+   ("no file gets a third" sitting) governs PHONE-LAT 2 alone, which was not made (DL-325); AM-30a; DL-182; DL-258's record; and AM-16 item 7's ARM latency measurement, which stays cut. The descriptive runs
+   registered before TEST by AM-16, AM-17 and AM-18 (the 160k controls; A, F and G; R1 and R2 and their students; α 50;
+   the calibration lists; the duplicate-free TEST set) were scored in the TEST session of record and may be reported in the
+   paper with their TEST values, labelled "registered before TEST; descriptive; seed 42"; AM-24 item 8 does not govern
+   them, and this amendment changes nothing about them.
+
+2. **Item A, PI-LAT 1: the latency and peak memory of four files on one Raspberry Pi 4.**
+   (a) **Files**, each by its sha256, checked on the device before the probe and again by each process before it loads the
+       file: E6 seed 42, INT8 by QAT, QNNPACK (cf14ae0362d07f6a576405320780622f504f1bccd032335c2968c02e37dbb0bb; DL-258); E3
+       seed 42, FP32 (4baa5bad682995091b66c67fb2d2ce467b3f139e02cc5a5cc62c243fe00f1a0d, iteration 76,000), built and loaded
+       as AM-30 item 6(a) and PHONE-LAT-RECIPE-1 state; E1 seed 42, FP32
+       (cf0879f7007dfacbd0d510085ff28a4b47ee845ddb8fd599611d74109e1d6a03; DL-99; DL-258), as the check that the weights do
+       not change the time; and G2's seed-42 file (E6 seed 42 with DL-293's group G2 in FP32), which item 3(e) makes, only
+       if it passes item 3(e)'s checks. No record holds a G2 file: DL-293 gives a state_dict sha256 for G0 alone, and the
+       group code at d4123c1d (src/quant/am29_islands.py) builds each variant in memory and writes none. For G2's seed-42
+       file only, AM-29 item 1's bar on latency and efficiency scoring and AM-29 item 11's bar on setting a mixed-precision
+       model beside an INT8 model's efficiency give way, for the timing here and the reporting of item 2(g); for every other
+       model of AM-29 they stand. No other file is timed. Every file is at seed 42. The files are copied to the device from
+       the laptop after this text is in force and before the probe.
+   (b) **Device and runtime**: one Raspberry Pi 4 Model B 8 GB (4 x Cortex-A72), as the set-up row (State, Devices) gives it; its
+       board and revision from /proc/cpuinfo, OS release and kernel entered with the probe's row; Raspberry Pi OS (64-bit)
+       Lite, Bookworm-based, on the group's own microSD card (the lender's card is never written); Python 3.11.x; the
+       torch 2.1.0 cp311 manylinux2014_aarch64 wheel, its sha256 equal to PyPI's; torchvision 0.16.0, as in DL-258's runtime, where the student code at 1f15cdf needs it (needed: the worker builds E3 and E1 with it; ITEMA-R1), the cp311 manylinux2014_aarch64 wheel with sha256 9ed5f21e5a56e466667c6f9f6f93dba2a75e29921108bd70043eaf8e9ba0a7cc, equal to PyPI's; numpy below 2.0 at the version of the environment of
+       record (1.26.4, DL-87; installed from its cp311 aarch64 wheel with sha256 7ab55401287bfec946ced39700c053796e7cc0e3acbef09993a9ad2adba6ca6e, equal to PyPI's); mkldnn off in every process (PHONE-FIX-1); qnnpack selected
+       before each INT8 or mixed-precision load; a heatsink, a fan and the official 5.1 V 3 A supply fitted for every step.
+   (c) **Threads, bound by pinning.** Before torch is imported, each process sets OMP_NUM_THREADS and OPENBLAS_NUM_THREADS
+       to the thread setting and then its CPU affinity (os.sched_setaffinity(0, the cores)); after the import it calls
+       torch.set_num_threads with the setting and torch.set_num_interop_threads(1). The cores are fixed by rule, not by a
+       time or a value: the device's cores sorted by cpuinfo_max_freq, highest first, ties to the higher index; the 1-thread
+       setting takes the first core of that list, the 4-thread setting the first four. On four equal cores this gives cpu3,
+       and cpu0 to cpu3; the 4-thread set is then every core, so there pinning binds nothing and only the thread count of
+       item 2(d)(4) can show the setting bound (item 2(g)). The list is computed once, before the probe, entered with each core's identifier and maximum
+       frequency in the probe's row, and used unchanged by every process of the probe and of the sittings; if a core's
+       cpuinfo_max_freq cannot be read or a listed core is offline, the probe fails. Each process records
+       torch.__config__.parallel_info() and the BLAS line of torch.__config__.show(), and reads its affinity back after
+       setting it, before the warm-up and after the timed block; a read-back other than the set cores is a failed process.
+   (d) **The probe**, registered here and made once before any timing, each part in its own pinned process: (1) a
+       synthetic convolution, fixed by the audited kit before the probe runs (item 5(b)), 10 warm-up and 50 timed passes at
+       the 1- and 4-thread settings, with the CPU and wall time of the timed block; (2) E3 on (f)'s tensor, 2 warm-up and 5
+       timed passes at each setting, with the CPU and wall time of the timed block, as records only: these times are never
+       reported, never compared with a sitting and used for nothing but this rule; (3) whether any process crashes or ends
+       with an error, or reads back an affinity other than the one set (item 2(c)); (4) in (1) and (2), the number of the
+       process's threads whose CPU time (/proc/self/task/*/stat) grew during the timed block by more than 5% of the block's
+       CPU time. The rule, fixed before any probe output exists: the probe passes if, in (1) and (2), the CPU/wall of each
+       setting is at most 0.5 above its thread setting, (3) holds, and the number of (4) is one at the 1-thread setting (at
+       the 4-thread setting it is recorded). If it fails, PI-LAT 1 is not run and is entered "not run: the probe failed
+       (AM-32)", and the paper keeps "latency on a target device is not measured". The probe is made again only after a
+       decision-log row states a cause outside the probe (a fault of the kit or of the device's setup), never because of a
+       number (AM-30 item 6(b)'s rule), and then with the same kit, cores and rule; a change to any of them needs a new
+       amendment.
+   (e) **The same output as the scored file.** Before any timing, each file's output on three synthetic 1 x 3 x 512 x 512
+       tensors (torch.randn from torch.Generator seeds 20261201, 20261202 and 20261203; their sha256s entered in the probe's
+       row) is computed on the device and on the laptop, both in torch 2.1.0 with mkldnn off and one thread, and with the
+       qnnpack engine selected before an INT8 or mixed-precision load, as the INT8 scorings of record used it (DL-18;
+       DL-267); each side prints its engine and the dtype of the model's quantized input. FP32 files pass if the largest
+       absolute logit difference is at most 1e-3 and the argmax agrees on at least 99.9% of pixels. INT8 and
+       mixed-precision files pass if the argmax agrees on at least 99.9% of the pixels whose top-two margin on the laptop
+       exceeds two steps of the output's quantization scale and on at least 99% of all pixels (DL-27's bound for ARM
+       outputs against the outputs of record), and at least 99.9% of output values differ by at most one step; the largest
+       difference is recorded. The scale is that of the quantized tensor that the model's last DeQuantStub reads, which the
+       kit records. A file that fails is not timed and is entered "not timed: output check failed (AM-32)".
+   (f) **Recipe**: DL-258's synthetic tensor (1 x 3 x 512 x 512; torch.randn from generator seed 20261110; sha256
+       ddce762bd74e394feb095ee7b7f645e98354393c4d0dfa02d822725db7d66b48); in each process 20 warm-up and 100 timed forward
+       passes, each pass timed and kept; the CPU and wall time of the timed block; the process's peak resident memory
+       (VmHWM) read after the import, after the load and at the end; the number of item 2(d)(4) for the timed block; the pinned cores' scaling_cur_freq, and vcgencmd
+       measure_temp, measure_clock arm and get_throttled, read before the warm-up and after the timed block; each file and
+       setting in a fresh process; 120 s idle between processes. Order (file and thread setting), written here so that no
+       Python version decides it: sitting 1 E1-1, E6-1, E3-4, E1-4, E3-1, G2-1, G2-4, E6-4; sitting 2 E3-4, E6-4, G2-1,
+       E1-4, E1-1, E3-1, G2-4, E6-1; sitting 3 E3-4, G2-4, E3-1, E6-4, G2-1, E6-1, E1-1, E1-4 (three shuffles, each of a
+       fresh copy of the list E6-1, E6-4, E3-1, E3-4, E1-1, E1-4, G2-1, G2-4, by one random.Random(32), in turn); a file
+       that is not timed (items 2(a) and 2(e)) is left out, and the rest keep their order. The device's state at the start
+       of every sitting: rebooted, with get_throttled reading 0x0 (if it does not, the sitting does not start; the supply and cable
+       are checked, the board is rebooted once more, both readings are entered, and a sitting starts only at 0x0); the performance governor set on every core and read back;
+       headless (no desktop session); the systemd timers that start scheduled jobs (apt-daily, apt-daily-upgrade, man-db
+       and any other that PI-SETUP-1 lists) stopped and read back as inactive; no other user process running; at least
+       5 minutes idle after the reboot before the first process; /proc/loadavg, and each network interface's received
+       and sent byte counts, read before and after each process; the kit started over SSH and run detached, and no file copied to or from the device
+       during a sitting. A reading that cannot be made is a reported deviation, never a reason to drop or repeat a sitting.
+       Three sittings on one day (+08:00), each started at least 30 minutes after the previous one ended, none started
+       before 08:00 or after 20:00; a sitting not started by 20:00 is not made and is entered with that reason. A failed
+       process (a crash, an error, or an affinity read back other than the one set) stops its sitting; the sitting is made
+       once more, whole and identical, only after a decision-log row states a cause outside the recipe (AM-24 item 6(a)),
+       never because of a value, and at most once. Never during a laptop transfer (XFER-QUIET-1); no dataset image, ever;
+       no accuracy from the device.
+   (g) **Readings and reporting** (amends AM-24 item 8 for this result only, and, for these four files only, AM-24 item
+       11(m)'s Stop: three sittings under this item, besides DL-258's, and no more; its Models clause, which gains G2's
+       seed-42 file; its May-show clause, which gains peak resident memory and gives the board's latency in place of the phone's; and its Method and Slot clauses, whose device is the Raspberry Pi 4 of item 2(b), not the phone, with item 2(f)'s state in place of the phone's). Three readings are made of each process,
+       by rules fixed here: (a) bound, if its CPU/wall is at most 0.5 above its thread setting, its affinity read back
+       unchanged (item 2(c)), and the number of item 2(d)(4) is one at the 1-thread setting and at most four at the
+       4-thread setting; (b) a change of level, if the medians of its timed passes 1 to 50 and 51 to 100 differ by more
+       than 10% of the smaller; (c) throttled, if get_throttled read before the warm-up or after the timed block shows any bit
+       from 0 to 3 (under-voltage, frequency capped, throttled, soft temperature limit), or the read after the timed block
+       shows any bit from 16 to 19; these four bits stay set until the next reboot, so after one such event every later
+       process of the sitting reads throttled. For each file and setting, whatever they show: each sitting's median, IQR, p95, CPU/wall, readings and peak
+       memory (VmHWM at the end, with its growth from after the import), and the median of the sittings' medians (of two
+       sittings, their mean), labelled "registered after TEST (AM-32); exploratory; synthetic input; one Raspberry Pi 4
+       Model B (Cortex-A72), torch 2.1.0 on Raspberry Pi OS (64-bit); FP32 with oneDNN off, not the board's fastest FP32
+       path (PHONE-FIX-1); peak memory of the process, Python and torch included". Two ratios only, each of the medians of
+       the sittings' medians, at a thread setting at which both files are bound, show no change of level and are not
+       throttled in every sitting: E3 over E6, and G2's seed-42 file over E6. E1 beside E3 is read descriptively, as the
+       check that the weights do not change the time; no rule depends on it. No other ratio is given. Never claimed: any
+       accuracy; a ratio between this item and DL-258's sitting or the x86 proxy (DL-257), or for another file, device,
+       runtime or setting; a ratio stated as a property of INT8, mixed precision or FP32 in general, or as INT8's speed-up
+       over the board's fastest FP32; anything about a smartphone or about deployment; AM-16 item 7's ARM latency
+       measurement, which stays cut. DL-258's sitting stays out of the paper (AUD-MVA-1, R1), and PHONE-LAT-READ-1 stands
+       for it. If Item A is made, the paper reports it as here, whatever it shows; if it is not made or not completed, the
+       paper keeps "latency on a target device is not measured" and gives the reason in one sentence. No sitting is
+       repeated because of a number.
+
+3. **Item B, the eight SE gates in FP32 at seeds 43 and 44 (VAL only).**
+   (a) **What.** DL-293's group G2 (the eight squeeze-and-excitation gates kept in FP32 within DeQuantStub/QuantStub, the
+       modules that DL-274 names; all else INT8, QNNPACK; re-entry on the quantization parameters that each seed's
+       checkpoint stores, as AM-29 item 2(b) states for seed 42), converted from E6's selected QAT checkpoints of record:
+       seed 43, epoch 13, sha256 33e88a879f7e81f382af6c046b78a70341b439c1ad7977195ef300411f2cb13a (DL-143); seed 44, epoch
+       13, sha256 61cb09d58a7b8db961295d8ac718cfb0ce50d8588e7e1184e5f8194d8d581a35 (DL-145). Each is checked by sha256
+       before it is loaded; a seed whose checkpoint is not found with that sha256 is entered "not run: checkpoint not kept
+       (AM-32)". Comparator: G0 (all INT8) at the same seed, scored in the same session, first and alone, G2 only after it
+       passes; G0 must reproduce E6's converted VAL of record exactly, unrounded (seed 43 0.3489743173122406, DL-143; seed
+       44 0.319689005613327, DL-145), and its state_dict companion of record by sha256 where the TEST-day manifest records
+       one, otherwise by the equality of every tensor and quantization parameter with the converted artifact of record
+       (seed 43 0b0a6bada81e4eb29b48514efa5272c400569c035942b0f97145af25e414ac35, DL-143; seed 44
+       ee7e22da92dfb4f27fbf4a8b93388beb5aabe857c7ac23195ff68f5a68c2d2ff, DL-145), as AM-29 item 2(c) checks seed 42's. A
+       miss stops that seed and is entered with its cause; the seed restarts only after a decision-log row states the cause
+       and the reproduction passes; no value made before it passes counts. For G0 and G2 of E6 at seeds 43 and 44, on VAL
+       only, AM-29 item 2(e)'s "no other seed is swept" and AM-24 item 5's bar on re-scoring a model of record through a
+       group, as AM-29 item 2(g) reads it, give way. AM-24 item 6 applies: one scoring per seed and group, and nothing is
+       changed after a VAL value is seen. No group is adopted, and G2 stays not eligible (AM-29 item 2(d)).
+   (b) **Kit**: Step 1's kit (am29_step1_20261117_v4.sh, f7f0784b…) at lane/l-am29-fix d4123c1d (DL-281),
+       changed only in the seed, the checkpoint, the groups (G0 and G2) and item 3(e)'s rebuild and export at seed 42, and
+       audited before use (item 5(b)). The lane script's model table holds E6 at seed 42 only (scripts/am29_islands.py at
+       d4123c1d); the entries for E6 seed 43 and seed 44, epoch 13, with (a)'s sha256s, are added by the kit's own wrapper
+       at run time and never in the repository, and the export of item 3(e) is the kit's own code; both are named by the
+       kit's sha256 and audited with it.
+   (c) **Split and setting**: VAL (846 images) only, with Step 1's scoring path in block B's setting (AM-29 item 10: CPU,
+       the student image b80b645d…, 8 threads with OMP_NUM_THREADS=8), every score row checked for 8 threads, a clean code
+       identity and the image digest; no TEST, ever (AM-24 items 2 and 8).
+   (d) **Reading and reporting** (AM-29 item 11's form). Both seeds are reported, whatever they show, beside seed 42's
+       DL-293 values: each seed's G0 and G2, unrounded, and G2 minus G0; the three per-seed differences beside their mean,
+       and the mean of seeds 43 and 44 also given alone, since G2 is followed up because of its seed-42 value (this
+       amendment's State). The mean of three is read against s·√(2/3) = 0.90 pp and the mean of two against s = 1.10 pp
+       (AM-29 item 11; DL-99), as context only: no scale licenses a claim of an effect, and a difference between two
+       conversions of the same weights holds for those weights only. Wording follows AM-29 item 11: "consistent with" or
+       "not supported by"; never "significantly", "outperforms", "confirms", "recovers" or "best"; no generalization to
+       TEST or deployment; no share of the INT8 loss is said to be recovered. Beside every G2 value, in the same table or
+       sentence, its cost is given: G2 keeps 1,512,280 of the 2,922,192 convolution parameters in FP32 (INT8 shares of
+       parameters and of MACs 0.4825 and 0.9938, DL-293; recorded again at seeds 43 and 44 by the same counter); the
+       parameter bytes of G2's seed-42 file by the counter of record (theoretical_weight_bytes, beside E6's 3,109,896,
+       DL-257) and its file's bytes (beside E6's 3,817,477, DL-257); and, if Item A gives them, that file's latency and peak
+       memory. Label: "mixed precision (AM-29 S29-8); exploratory; registered after TEST (AM-29 for seed 42; AM-32 for seeds
+       43 and 44); VAL (846 images); seeds 42 to 44; not evaluated on TEST". Such a model is never called INT8, and it is
+       never presented as keeping INT8's size.
+   (e) **G2's seed-42 file, for Item A.** The kit of (b) rebuilds G2 from E6 seed 42's selected QAT checkpoint of record
+       (epoch_ckpts/e15.pt, sha256 74fd438a9e953ce84117a61454b879940b0a6a8f357e7705c22a86ab0ed847a5), after G0 reproduces
+       0.33082112669944763 and its state_dict companion (34b0e9077debedf1826a760ee18ad940f7a5f4a8c41817019a93aaa7f280eaa2)
+       as AM-29 item 2(c) requires; AM-24 item 5 gives way for this rebuild as AM-29 item 2(g) words it for Step 1. G2 must
+       reproduce DL-293's VAL 0.3531908094882965 exactly, unrounded, and its shares 0.4825 and 0.9938. It is then exported
+       as TorchScript with the qnnpack engine, by code that the kit names by commit and sha256, and the export's outputs on
+       item 2(e)'s three tensors must equal the in-memory model's exactly on the laptop. Its sha256, parameter bytes and
+       file bytes are entered in the decision log before it is copied to the device. If any check misses, the file is not
+       made, Item A runs without it, and this is entered with its cause.
+
+4. **Item C, the first images of S in the paper.**
+   (a) **Source, fixed by rule.** The source is the thesis's figure of record for AM-27 item 3(b): AM-27a's Figure 4.10(a)
+       (fig4_10a.png, sha256 310538351b6a316482617fd84b3611e68e05634b800eea41687e043fc898f843; DL-330), which holds the
+       first three images of S (DL-182's order: its 10th, 50th and 90th percentile picks), clean only, in the columns input,
+       teacher, E1, E3, E6 and ground truth. The choice follows MVA-D811-1's rule, written on 2026-12-01 before AM-27b's run
+       could exist: AM-27b's rendering if its TEST run passed by 12:00 +08:00 on 2026-12-03, otherwise AM-27a's. AM-27b's
+       run was not made (this amendment's State), so the source is AM-27a's file, whatever it shows. The sha256 of
+       AM-27a's figures is on master in its run's decision-log row (DL-330); the files are kept on the laptop. Before any
+       tile is cut, a member of the group checks the file's sha256 against DL-330 and, in the run's manifest
+       (manifest_figures_am27a.json, 069370b46fd0f526dc2cebd542dfb24672d9e1aba0c4d7ea8ebbe954688a19df, DL-330), that its
+       three rows are S's positions 1 to 3 in DL-182's order; if either check misses, there is no Figure 2.
+   (b) **The figure, fixed here before it is assembled for the paper.** Only if (c)'s check finds all three images
+       allowed, and only if the paper's body, measured once by lane MVA-1's method as the last step before assembly and before
+       item 6's cut for Item C, on v1.2's text as it then stands (an item of A or B not yet entered stands in its fallback text of
+       item 6), with an empty box of the figure's size (one column wide; three rows of four tiles and the
+       legend, at the file's aspect) in Figure 2's place, is at or below 4.00 pages after steps 1 to 4 of the fixed cut order, each applied
+       in turn only while the body exceeds 4.00 pages (n-5's
+       duplicate clause; the broad-loss clause; Table 3's rows 2 to 5 merged into one row; the controls table as two
+       sentences), the paper shows one figure; otherwise it shows no qualitative figure, and nothing is substituted. The
+       figure: the three images in the columns input, E3, E6 and ground truth, in that order (AM-27a's reading order). The
+       teacher and E1 are not shown, and no row, column or condition is added, dropped or chosen later, whatever the page
+       allows; the columns are those of the paper's question (the distilled FP32 student and its INT8 conversion), and the
+       group has already viewed every column of these images (this amendment's State). The tiles are cut whole at tile
+       boundaries from the file named in (a), with the per-image values that the figure prints, joined without resampling and scaled by one factor by the
+       page layout only; the part's legend and the line under it are cut whole and placed below the tiles, unchanged;
+       never cropped within a tile, replaced, re-predicted, rendered again or redrawn (DL-182 (5)). No new TEST use:
+       nothing is evaluated, predicted or rendered again.
+   (c) **Licences, by a rule fixed before any lookup.** After this text is in force and before any assembly, one member of
+       the group, Ainsley De Luna, never an AI session, looks up each of the three images by file name in
+       PlantSeg v7's Metadata.csv (the dataset of record, DL-80) and enters, for images 1 to 3, the licence field's text as written (any personal name or web address in it replaced by "[removed]")
+       and "allowed" or "not allowed"; the row records no file name, URL or creator (AM-27 item 6). Allowed: the image's
+       own licence is CC0, a public-domain mark or CC BY (any version), and a source is listed for the credit line. Not
+       allowed: anything with NC, ND or SA; "all rights reserved"; unknown, blank or unlisted; a licence field that names no
+       licence or more than one; a file name that matches no row or more than one row. The call follows from the field
+       as written by this rule alone. The lookup is made once; a later row may only correct a copying error, quoting the
+       field. If one image is not allowed, there is no Figure 2 and nothing is substituted. The ground-truth
+       column prints PlantSeg's masks (CC BY-NC 4.0, Zenodo v7): the review copy credits them "masks: PlantSeg [ref],
+       CC BY-NC 4.0"; after acceptance, a member of the group asks PlantSeg's authors for written permission for the
+       camera-ready, and without that permission on record before the copyright form is signed, the camera-ready drops the
+       ground-truth column and says why. The credit line (creator if listed, source, licence, "greyscaled, scaled and
+       overlaid") is written by the group into the submission and camera-ready files only; every AI session's copy carries
+       "[credit line placed by the group]".
+   (d) **Who handles it and what the paper says.** AM-27 item 6 applies: the figure is assembled and placed in the paper by
+       a member of the group; no AI session opens it, a tile, a mask or the identities of S. Every copy of the paper that an AI session
+       receives (a file, a page, a print or a screenshot), and every page measure of item 4(b), carries in Figure 2's
+       place an empty box of the figure's size marked "[Figure 2 placed by the group]", as the credit line is handled
+       (item 4(c)); an AI audit of the paper reads its caption only, and the caption prints no per-image value, class
+       name or file name. The figure and its tiles stay on the laptop and are never committed to a repository or put
+       in a bundle. A fault the group finds is described in words that say nothing about what a model predicted
+       (AM-27a item 5). AM-27 item 7 and AM-27a item 7 are amended for this use only: the paper shows the figure as
+       examples chosen by DL-182's rule and says so, states that each image is shown as it came out and gives the outcome
+       of AM-27a's check, and states that no claim rests on the figure.
+
+5. **Records, kits and who sees what.**
+   (a) **Records** (AM-24 item 9). Each item's kit, probe, checks, sittings and scorings, Item C's licence row, its page measure
+       with each cut step applied, and the figure's sha256 are entered in the decision log by the end of the day after, marked "exploratory (AM-32)", with
+       every sha256; each entry names its comparator and the comparator's value; an item not run is entered with its
+       reason. The probe's row is entered before the first sitting.
+   (b) **Kits and audit** (AM-29 item 15's form; DL-24, as DL-277 and DL-279 amend it). Each item runs from a kit outside
+       the repository that names its code by commit and sha256, audited before use, with its sha256 and audit entered in a
+       decision-log row before its first step (for Item A, before the probe), and is run by Ice De Luna after the
+       orchestrator's GO. The audit of Item A's kit records the probe's synthetic convolution and checks that the kit
+       computes items 2(c) to 2(g) as written here. A change after an audit is used only after a diff-only audit of it is
+       entered.
+   (c) **Who sees what.** AM-27 item 6 and AM-29 item 14 apply to every step: no AI session opens a TEST image, a mask, a
+       per-image file, the cache, the identities of S, PlantSeg's Metadata.csv or a figure of AM-27 or AM-27a; no VAL image
+       is opened for this amendment; kits print counts, hashes, dataset-level values and PASS or STOP lines only.
+
+6. **Cut.** 12:00 +08:00 on 2026-12-27 for Items B and C (PLAN-AMEND-REVIVE-1; first 2026-12-20), and 12:00 +08:00 on 2026-12-30 for Item A (PLAN-AMEND-PI-3), by the clock, never by a result. An item not finished by then is
+   entered "not completed by AM-32's cut" and is not reported; the paper then keeps v1.1's text for it (Item A: "latency on a target device is not measured"; Item B: G2 at seed 42 only, as Table 3 gives it; Item C: no qualitative figure). Order: Item B on the laptop after this text is in force (AM-27a's run and its records are on master, DL-330), item 3(e) first; Item A after item 3(e)'s record (the file made, or entered as not made) and after the set-up row (State, Devices) is on master; Item C after (c)'s licence row.
+
 ## Status of PREREGISTRATION §10 items after these amendments
 
 | Item | Status |
